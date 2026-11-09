@@ -1,0 +1,25 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+\#*\#
+
+# Local backups and logs
+*.bak
+*.log
+config/btop/btop.log
+
+# Personal or generated data
+config/alacritty/themes/
+config/gtk-4.0/servers
+config/gtk-3.0/bookmarks
+
+# Personal wallpapers (keep the bundled default)
+wallpapers/*
+!wallpapers/README.md
+!wallpapers/default.png
+
+# Runtime files
+config/hypr/hyprpaper.conf.lock

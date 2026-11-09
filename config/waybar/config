@@ -1,0 +1,83 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 48,
+  "spacing": 10,
+
+  "modules-left": [
+    "custom/hostname",
+    "hyprland/workspaces",
+    "wlr/taskbar"
+  ],
+  "modules-center": [
+    "hyprland/window",
+    "hyprland/language"
+  ],
+  "modules-right": [
+    "tray",
+    "custom/weather",
+    "custom/audio",
+    "network",
+    "clock"
+  ],
+  "custom/hostname": {
+    "format": " 🖳  {}",
+    "exec": "/usr/bin/hostname -f",
+    "interval": "once",
+    "on-click": "/bin/alacritty -e /bin/btop"
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "on-scroll-up": "hyprctl dispatch workspace e-1",
+    "on-scroll-down": "hyprctl dispatch workspace e+1",
+    "all-outputs": false
+  },
+  "wlr/taskbar": {
+    "on-click": "activate",
+    "on-click-middle": "close",
+    "ignore-list": [
+      "foot"
+    ]
+  },
+  "hyprland/window": {
+    "max-length": 128
+  },
+  "hyprland/language": {
+    "format-pl": "[pl]",
+    "format-en": "[us]",
+    "format-latam": "[latam]",
+    "on-click": "hyprctl switchxkblayout current next"
+  },
+  "tray": {
+    "spacing": 10,
+    "icon-size": 40
+  },
+  "custom/weather": {
+    "exec": "~/.config/waybar/wittr.sh",
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": true,
+    "interval": 900
+  },
+  "custom/audio": {
+    "format": "{}",
+    "signal": 8,
+    "interval": "once",
+    "exec": "$HOME/.config/waybar/scripts/audio.sh",
+    "on-click": "pavucontrol"
+  },
+  "network": {
+    "format-wifi": " {signalStrength}%",
+    "format-ethernet": "Connected  ",
+    "tooltip-format": "{ifname}: {gwaddr}",
+    "format-linked": "{ifname} (No IP)",
+    "format-disconnected": "Disconnected ⚠",
+    "format-alt": "{ifname}: {ipaddr}/{cidr}",
+    "on-click-right": "nm-connection-editor"
+  },
+  "clock": {
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "format-alt": "{:%d-%m-%Y}"
+  }
+}

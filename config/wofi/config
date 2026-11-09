@@ -1,0 +1,11 @@
+allow_images=true
+image_size=54
+width=600
+height=200
+insensitive=true
+mode=drun,run
+columns=1
+padding:10
+lines=7
+no_actions=true
+hide_search=false

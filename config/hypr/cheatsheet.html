@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hyprland Keybindings Cheatsheet</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 11px; }
+  body {
+    font-family: "DejaVu Sans", "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1a1a1a; background: #fff; padding: 18px;
+  }
+  header {
+    display: flex; align-items: baseline; justify-content: space-between;
+    border-bottom: 3px solid #1a1a1a; padding-bottom: 6px; margin-bottom: 12px;
+  }
+  header h1 { font-size: 2rem; letter-spacing: .5px; }
+  header .sub { color: #555; font-size: 1.1rem; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card {
+    border: 1px solid #c8c8c8; border-radius: 8px; background: #fafafa;
+    overflow: hidden; break-inside: avoid; page-break-inside: avoid;
+  }
+  .card h2 {
+    background: #1a1a1a; color: #fff; font-size: 1.25rem;
+    padding: 5px 12px; letter-spacing: .4px;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 3.5px 12px; border-bottom: 1px solid #c8c8c8; vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  td.key { white-space: nowrap; width: 42%; }
+  kbd {
+    font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 1rem;
+    background: #fff; border: 1px solid #c8c8c8; border-bottom-width: 2px;
+    border-radius: 4px; padding: 0 6px; display: inline-block; line-height: 1.6;
+  }
+  .medialine { display: flex; justify-content: space-between; }
+  .medialine span { width: 50%; }
+  .medialine span:first-child { text-align: right; padding-right: 8px; }
+  footer { margin-top: 10px; font-size: .95rem; color: #555; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hyprland &mdash; Keybindings Cheatsheet</h1>
+  <span class="sub">SUPER = Windows/Super key</span>
+</header>
+
+<div class="grid">
+
+  <section class="card">
+    <h2>Launchers</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>T</kbd></td><td>Terminal (alacritty)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>D</kbd></td><td>App menu (wofi)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>E</kbd></td><td>File manager (nautilus)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>B</kbd></td><td>Browser (firefox)</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Windows</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>Q</kbd></td><td>Close window</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>F</kbd></td><td>Toggle fullscreen</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SPACE</kbd></td><td>Toggle floating &amp; center</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>O</kbd></td><td>Toggle window opacity</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>W</kbd></td><td>Wallpaper picker (rofi)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>CTRL</kbd> <kbd>W</kbd></td><td>Random wallpaper</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Focus (Vim-style)</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>H</kbd></td><td>Focus left</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>J</kbd></td><td>Focus down</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>K</kbd></td><td>Focus up</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>L</kbd></td><td>Focus right</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Move Window</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>H</kbd></td><td>Move left</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>J</kbd></td><td>Move down</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>K</kbd></td><td>Move up</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>L</kbd></td><td>Move right</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Resize Window (hold to repeat)</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>CTRL</kbd> <kbd>H</kbd></td><td>Shrink width</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>CTRL</kbd> <kbd>L</kbd></td><td>Grow width</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>CTRL</kbd> <kbd>K</kbd></td><td>Shrink height</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>CTRL</kbd> <kbd>J</kbd></td><td>Grow height</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Mouse</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>LMB</kbd></td><td>Move window</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>RMB</kbd></td><td>Resize window</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Workspaces</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>1</kbd>&ndash;<kbd>0</kbd></td><td>Switch to workspace 1&ndash;10</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>1</kbd>&ndash;<kbd>0</kbd></td><td>Move window to workspace 1&ndash;10</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Screenshots</h2>
+    <table>
+      <tr><td class="key"><kbd>PRINT</kbd></td><td>Full screen &rarr; ~/Pictures</td></tr>
+      <tr><td class="key"><kbd>SHIFT</kbd> <kbd>PRINT</kbd></td><td>Select region (slurp)</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Clipboard &amp; Input</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>V</kbd></td><td>Clipboard history (cliphist)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>Z</kbd></td><td>Switch keyboard layout</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>System</h2>
+    <table>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>TAB</kbd></td><td>Lock screen (hyprlock)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>ESC</kbd></td><td>Logout menu (wlogout)</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>E</kbd></td><td>Exit Hyprland</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>C</kbd></td><td>Reload config</td></tr>
+      <tr><td class="key"><kbd>SUPER</kbd> <kbd>SHIFT</kbd> <kbd>W</kbd></td><td>Toggle waybar</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Media Keys</h2>
+    <table>
+      <tr><td class="key"><kbd>VOL&uarr;</kbd></td><td>Volume +5%</td></tr>
+      <tr><td class="key"><kbd>VOL&darr;</kbd></td><td>Volume &minus;5%</td></tr>
+      <tr><td class="key"><kbd>MUTE</kbd></td><td>Toggle mute</td></tr>
+      <tr><td class="key"><kbd>PLAY</kbd></td><td>Play / pause</td></tr>
+      <tr><td class="key"><kbd>NEXT</kbd></td><td>Next track</td></tr>
+      <tr><td class="key"><kbd>PREV</kbd></td><td>Previous track</td></tr>
+    </table>
+  </section>
+
+</div>
+
+<footer>
+  Mirrors ~/.config/hypr/keybinds.conf &middot; Print landscape (or let the browser fit columns).
+</footer>
+
+</body>
+</html>
